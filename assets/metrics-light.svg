@@ -1,79 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 108" width="900" height="108" role="img" aria-label="Production Engineering Impact Highlights">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="128" viewBox="0 0 960 128" role="img" aria-labelledby="met-title-l met-desc-l">
+  <title id="met-title-l">Verified Production Engineering Metrics</title>
+  <desc id="met-desc-l">5,000+ Careeroo users, 12,300+ automated tests, 57 API modules with ZATCA Phase 2, and 85% AI dispute resolution.</desc>
+
   <defs>
-    <linearGradient id="m-bg-l" x1="0%" y1="0%" x2="0%" y2="100%">
+    <linearGradient id="card-l" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="100%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#F8F9FB" />
     </linearGradient>
-    <linearGradient id="bar-1l" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2563EB" />
-      <stop offset="100%" stop-color="#4F46E5" />
+    <linearGradient id="accent-crim-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C5132D" />
+      <stop offset="100%" stop-color="#E11D48" />
     </linearGradient>
-    <linearGradient id="bar-2l" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0D9488" />
-      <stop offset="100%" stop-color="#059669" />
-    </linearGradient>
-    <linearGradient id="bar-3l" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#4F46E5" />
-      <stop offset="100%" stop-color="#7C3AED" />
-    </linearGradient>
-    <linearGradient id="bar-4l" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#D97706" />
-      <stop offset="100%" stop-color="#0D9488" />
+    <linearGradient id="accent-steel-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#64748B" />
     </linearGradient>
   </defs>
 
   <style>
-    .c1 { opacity: 0; animation: cardIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.08s forwards; }
-    .c2 { opacity: 0; animation: cardIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.2s forwards; }
-    .c3 { opacity: 0; animation: cardIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.32s forwards; }
-    .c4 { opacity: 0; animation: cardIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.44s forwards; }
-    .glow-1 { animation: accentPulse 5s ease-in-out 0s infinite; }
-    .glow-2 { animation: accentPulse 5s ease-in-out 1.25s infinite; }
-    .glow-3 { animation: accentPulse 5s ease-in-out 2.5s infinite; }
-    .glow-4 { animation: accentPulse 5s ease-in-out 3.75s infinite; }
-    @keyframes cardIn {
+    .sans { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .k1 { opacity: 0; animation: up 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.08s forwards; }
+    .k2 { opacity: 0; animation: up 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.20s forwards; }
+    .k3 { opacity: 0; animation: up 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.32s forwards; }
+    .k4 { opacity: 0; animation: up 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.44s forwards; }
+    @keyframes up {
       from { opacity: 0; transform: translateY(10px); }
       to { opacity: 1; transform: translateY(0); }
     }
-    @keyframes accentPulse {
-      0%, 100% { opacity: 0.6; }
-      50% { opacity: 1; }
-    }
     @media (prefers-reduced-motion: reduce) {
-      .c1, .c2, .c3, .c4 { opacity: 1; animation: none; }
-      .glow-1, .glow-2, .glow-3, .glow-4 { animation: none; opacity: 0.9; }
+      .k1, .k2, .k3, .k4 { opacity: 1; animation: none; }
     }
   </style>
 
-  <g class="c1">
-    <rect x="2" y="4" width="212" height="100" rx="10" fill="url(#m-bg-l)" stroke="#E2E8F0" stroke-width="1.2" />
-    <rect x="2" y="4" width="212" height="3" rx="1.5" fill="url(#bar-1l)" class="glow-1" />
-    <text x="18" y="39" fill="#0F172A" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="700">5,000+</text>
-    <text x="18" y="61" fill="#1D4ED8" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">CAREEROO USERS</text>
-    <text x="18" y="82" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11">15K+ daily tasks · 10 containers</text>
+  <g class="k1">
+    <rect x="2" y="4" width="228" height="120" rx="12" fill="url(#card-l)" stroke="#DCE1EA" stroke-width="1.2" />
+    <rect x="2" y="4" width="228" height="2.5" rx="1.25" fill="url(#accent-crim-l)" />
+    <text x="18" y="27" class="mono" font-size="9.5" fill="#64748B" letter-spacing="1.2">01 // PRODUCTION SCALE</text>
+    <text x="18" y="64" class="sans" font-size="28" font-weight="800" fill="#0F1117" letter-spacing="-0.6">5,000+</text>
+    <text x="18" y="85" class="mono" font-size="10.5" font-weight="600" fill="#C5132D">CAREEROO USERS</text>
+    <text x="18" y="103" class="sans" font-size="11" fill="#475569">15K+ daily Celery tasks · 10 containers</text>
+    <rect x="18" y="112" width="196" height="2.5" rx="1.25" fill="#E5E9F0" />
+    <rect x="18" y="112" width="0" height="2.5" rx="1.25" fill="url(#accent-crim-l)">
+      <animate attributeName="width" from="0" to="164" dur="1.2s" begin="0.2s" fill="freeze" />
+    </rect>
   </g>
 
-  <g class="c2">
-    <rect x="230" y="4" width="212" height="100" rx="10" fill="url(#m-bg-l)" stroke="#E2E8F0" stroke-width="1.2" />
-    <rect x="230" y="4" width="212" height="3" rx="1.5" fill="url(#bar-2l)" class="glow-2" />
-    <text x="246" y="39" fill="#0F172A" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="700">12,300+</text>
-    <text x="246" y="61" fill="#0F766E" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">AUTOMATED TESTS</text>
-    <text x="246" y="82" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11">8.3K Careeroo · 4K Aouj ERP</text>
+  <g class="k2">
+    <rect x="245" y="4" width="228" height="120" rx="12" fill="url(#card-l)" stroke="#DCE1EA" stroke-width="1.2" />
+    <rect x="245" y="4" width="228" height="2.5" rx="1.25" fill="url(#accent-steel-l)" />
+    <text x="261" y="27" class="mono" font-size="9.5" fill="#64748B" letter-spacing="1.2">02 // VERIFICATION</text>
+    <text x="261" y="64" class="sans" font-size="28" font-weight="800" fill="#0F1117" letter-spacing="-0.6">12,300+</text>
+    <text x="261" y="85" class="mono" font-size="10.5" font-weight="600" fill="#1E293B">AUTOMATED TESTS</text>
+    <text x="261" y="103" class="sans" font-size="11" fill="#475569">8.3K Careeroo · 4K Aouj ERP (247 suites)</text>
+    <rect x="261" y="112" width="196" height="2.5" rx="1.25" fill="#E5E9F0" />
+    <rect x="261" y="112" width="0" height="2.5" rx="1.25" fill="url(#accent-steel-l)">
+      <animate attributeName="width" from="0" to="180" dur="1.2s" begin="0.35s" fill="freeze" />
+    </rect>
   </g>
 
-  <g class="c3">
-    <rect x="458" y="4" width="212" height="100" rx="10" fill="url(#m-bg-l)" stroke="#E2E8F0" stroke-width="1.2" />
-    <rect x="458" y="4" width="212" height="3" rx="1.5" fill="url(#bar-3l)" class="glow-3" />
-    <text x="474" y="39" fill="#0F172A" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="700">57 APIs</text>
-    <text x="474" y="61" fill="#4338CA" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">SAUDI ERP · ZATCA P2</text>
-    <text x="474" y="82" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11">4 ledgers · 7+ tools unified</text>
+  <g class="k3">
+    <rect x="488" y="4" width="228" height="120" rx="12" fill="url(#card-l)" stroke="#DCE1EA" stroke-width="1.2" />
+    <rect x="488" y="4" width="228" height="2.5" rx="1.25" fill="url(#accent-crim-l)" />
+    <text x="504" y="27" class="mono" font-size="9.5" fill="#64748B" letter-spacing="1.2">03 // ENTERPRISE ERP</text>
+    <text x="504" y="64" class="sans" font-size="28" font-weight="800" fill="#0F1117" letter-spacing="-0.6">57 APIs</text>
+    <text x="504" y="85" class="mono" font-size="10.5" font-weight="600" fill="#C5132D">4 LEDGERS · ZATCA P2</text>
+    <text x="504" y="103" class="sans" font-size="11" fill="#475569">7+ tools unified in 4 months · 26 workers</text>
+    <rect x="504" y="112" width="196" height="2.5" rx="1.25" fill="#E5E9F0" />
+    <rect x="504" y="112" width="0" height="2.5" rx="1.25" fill="url(#accent-crim-l)">
+      <animate attributeName="width" from="0" to="172" dur="1.2s" begin="0.5s" fill="freeze" />
+    </rect>
   </g>
 
-  <g class="c4">
-    <rect x="686" y="4" width="212" height="100" rx="10" fill="url(#m-bg-l)" stroke="#E2E8F0" stroke-width="1.2" />
-    <rect x="686" y="4" width="212" height="3" rx="1.5" fill="url(#bar-4l)" class="glow-4" />
-    <text x="702" y="39" fill="#0F172A" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="700">85% AI</text>
-    <text x="702" y="61" fill="#B45309" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">DISPUTE RESOLUTION</text>
-    <text x="702" y="82" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11">7 LangGraph subgraphs · 1–2s</text>
+  <g class="k4">
+    <rect x="731" y="4" width="227" height="120" rx="12" fill="url(#card-l)" stroke="#DCE1EA" stroke-width="1.2" />
+    <rect x="731" y="4" width="227" height="2.5" rx="1.25" fill="url(#accent-steel-l)" />
+    <text x="747" y="27" class="mono" font-size="9.5" fill="#64748B" letter-spacing="1.2">04 // MULTI-AGENT AI</text>
+    <text x="747" y="64" class="sans" font-size="28" font-weight="800" fill="#0F1117" letter-spacing="-0.6">85% AI</text>
+    <text x="747" y="85" class="mono" font-size="10.5" font-weight="600" fill="#1E293B">DISPUTE RESOLUTION</text>
+    <text x="747" y="103" class="sans" font-size="11" fill="#475569">7 LangGraph subgraphs · 1–2s latency</text>
+    <rect x="747" y="112" width="195" height="2.5" rx="1.25" fill="#E5E9F0" />
+    <rect x="747" y="112" width="0" height="2.5" rx="1.25" fill="url(#accent-steel-l)">
+      <animate attributeName="width" from="0" to="166" dur="1.2s" begin="0.65s" fill="freeze" />
+    </rect>
   </g>
 </svg>

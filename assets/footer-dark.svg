@@ -1,36 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="900" height="72" role="img" aria-label="Ahmed Shawky — AI Backend Engineering Portfolio">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="86" viewBox="0 0 960 86" role="img" aria-labelledby="ft-t ft-d">
+  <title id="ft-t">Ahmed Shawky — Backend &amp; AI Systems Portfolio</title>
+  <desc id="ft-d">Minimal closing banner with ambient crimson horizon motion.</desc>
   <defs>
-    <linearGradient id="f-bg-d" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0B1120" />
-      <stop offset="50%" stop-color="#0F172A" />
-      <stop offset="100%" stop-color="#0B1120" />
+    <linearGradient id="ft-bg-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B0C10" />
+      <stop offset="50%" stop-color="#13151D" />
+      <stop offset="100%" stop-color="#0B0C10" />
     </linearGradient>
-    <linearGradient id="f-wave-d" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25" />
-      <stop offset="50%" stop-color="#34D399" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.25" />
+    <radialGradient id="ft-glow-d" cx="50%" cy="100%" r="55%">
+      <stop offset="0%" stop-color="#C5132D" stop-opacity="0.34" />
+      <stop offset="65%" stop-color="#C5132D" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0B0C10" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ft-wave-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C5132D" stop-opacity="0.05" />
+      <stop offset="50%" stop-color="#C5132D" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.08" />
     </linearGradient>
-    <clipPath id="f-clip-d">
-      <rect x="0.5" y="0.5" width="899" height="71" rx="12" />
-    </clipPath>
+    <pattern id="ft-grid-d" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="1" />
+    </pattern>
+    <clipPath id="ft-clip-d"><rect x="0.75" y="0.75" width="958.5" height="84.5" rx="14" /></clipPath>
   </defs>
   <style>
-    .wave-1 { animation: drift 9s ease-in-out infinite alternate; }
-    .wave-2 { animation: driftRev 11s ease-in-out infinite alternate; }
-    @keyframes drift { from { transform: translateX(-30px); } to { transform: translateX(30px); } }
-    @keyframes driftRev { from { transform: translateX(30px); } to { transform: translateX(-30px); } }
-    @media (prefers-reduced-motion: reduce) { .wave-1, .wave-2 { animation: none; } }
+    .sans { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .w1 { animation: d1 10s ease-in-out infinite alternate; }
+    .w2 { animation: d2 13s ease-in-out infinite alternate; }
+    @keyframes d1 { from { transform: translateX(-28px); } to { transform: translateX(28px); } }
+    @keyframes d2 { from { transform: translateX(28px); } to { transform: translateX(-28px); } }
+    @media (prefers-reduced-motion: reduce) { .w1, .w2 { animation: none; } }
   </style>
-  <g clip-path="url(#f-clip-d)">
-    <rect width="900" height="72" fill="url(#f-bg-d)" />
-    <path d="M-40,56 C180,26 360,72 540,42 C720,12 820,58 940,36 L940,76 L-40,76 Z" fill="url(#f-wave-d)" opacity="0.55" class="wave-1" />
-    <path d="M-40,62 C210,36 420,76 620,46 C760,26 850,56 940,44 L940,76 L-40,76 Z" fill="url(#f-wave-d)" opacity="0.35" class="wave-2" />
-    <text x="450" y="34" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600" letter-spacing="0.3">
+  <g clip-path="url(#ft-clip-d)">
+    <rect width="960" height="86" fill="url(#ft-bg-d)" />
+    <rect width="960" height="86" fill="url(#ft-grid-d)" />
+    <rect width="960" height="86" fill="url(#ft-glow-d)" />
+    <path d="M-40,68 C210,36 420,86 620,52 C770,28 870,66 1000,46 L1000,90 L-40,90 Z" fill="url(#ft-wave-d)" opacity="0.65" class="w1" />
+    <path d="M-40,74 C240,48 450,86 670,58 C800,40 890,68 1000,56 L1000,90 L-40,90 Z" fill="url(#ft-wave-d)" opacity="0.4" class="w2" />
+    <text x="480" y="38" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#F3F4F6" letter-spacing="0.4">
       Engineered for Reliability · Verified in Production
     </text>
-    <text x="450" y="53" text-anchor="middle" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="0.4">
-      FASTAPI · DJANGO · POSTGRESQL · REDIS · CELERY · LANGGRAPH · PRODUCTION RAG
+    <text x="480" y="59" text-anchor="middle" class="mono" font-size="10.5" fill="#9CA3AF" letter-spacing="1.2">
+      AHMED SHAWKY  ·  FASTAPI · DJANGO · POSTGRESQL · CELERY · LANGGRAPH · RAG
     </text>
   </g>
-  <rect x="0.75" y="0.75" width="898.5" height="70.5" rx="12" fill="none" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="0.75" y="0.75" width="958.5" height="84.5" rx="14" fill="none" stroke="#242834" stroke-width="1.5" />
 </svg>

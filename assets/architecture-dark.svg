@@ -1,66 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 164" width="900" height="164" role="img" aria-label="Production AI and Backend System Architecture Flow">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="196" viewBox="0 0 960 196" role="img" aria-labelledby="arch-title arch-desc">
+  <title id="arch-title">Production Backend and AI Architecture Blueprint</title>
+  <desc id="arch-desc">Data flow from edge and enterprise integrations through FastAPI and Django services into PostgreSQL, Celery workers, and LangGraph multi-LLM pipelines.</desc>
+
   <defs>
-    <linearGradient id="arch-bg-d" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0D1321" />
-      <stop offset="50%" stop-color="#111827" />
-      <stop offset="100%" stop-color="#0D1321" />
+    <linearGradient id="abg-d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C0E13" />
+      <stop offset="100%" stop-color="#141720" />
     </linearGradient>
-    <filter id="glow-d" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="2.5" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
+    <pattern id="agrid-d" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="1" />
+    </pattern>
+    <clipPath id="aclip-d">
+      <rect x="0.75" y="0.75" width="958.5" height="194.5" rx="14" />
+    </clipPath>
   </defs>
 
   <style>
-    .flow-line { stroke-dasharray: 5 5; animation: flowDash 1.6s linear infinite; }
-    .flow-line-slow { stroke-dasharray: 5 6; animation: flowDash 2.2s linear infinite; }
-    .card-glow-a { animation: borderPulse 4.2s ease-in-out infinite; }
-    .card-glow-b { animation: borderPulse 4.2s ease-in-out 1.4s infinite; }
-    .card-glow-c { animation: borderPulse 4.2s ease-in-out 2.8s infinite; }
-    @keyframes flowDash { to { stroke-dashoffset: -20; } }
-    @keyframes borderPulse {
-      0%, 100% { stroke-opacity: 0.4; }
-      50% { stroke-opacity: 0.95; }
-    }
+    .sans { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .flow-c { stroke-dasharray: 5 5; animation: fmove 1.8s linear infinite; }
+    .flow-s { stroke-dasharray: 5 6; animation: fmove 2.4s linear infinite; }
+    @keyframes fmove { to { stroke-dashoffset: -20; } }
     @media (prefers-reduced-motion: reduce) {
-      .flow-line, .flow-line-slow, .card-glow-a, .card-glow-b, .card-glow-c { animation: none; }
+      .flow-c, .flow-s { animation: none; }
     }
   </style>
 
-  <rect x="0.75" y="0.75" width="898.5" height="162.5" rx="12" fill="url(#arch-bg-d)" stroke="#1E293B" stroke-width="1.5" />
+  <g clip-path="url(#aclip-d)">
+    <rect width="960" height="196" fill="url(#abg-d)" />
+    <rect width="960" height="196" fill="url(#agrid-d)" />
 
-  <path d="M 192 82 H 256" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-opacity="0.5" class="flow-line" />
-  <path d="M 480 82 H 516 V 44 H 552" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-opacity="0.5" class="flow-line" />
-  <path d="M 480 82 H 516 V 120 H 552" fill="none" stroke="#34D399" stroke-width="1.6" stroke-opacity="0.5" class="flow-line-slow" />
+    <text x="24" y="24" class="mono" font-size="9.5" fill="#64748B" letter-spacing="1.6">REFERENCE ARCHITECTURE // DISTRIBUTED BACKEND &amp; PRODUCTION AI</text>
 
-  <circle r="3.2" fill="#38BDF8" filter="url(#glow-d)">
-    <animateMotion dur="2s" repeatCount="indefinite" path="M 192 82 H 256" />
-  </circle>
-  <circle r="3.2" fill="#38BDF8" filter="url(#glow-d)">
-    <animateMotion dur="2.6s" begin="0.5s" repeatCount="indefinite" path="M 480 82 H 516 V 44 H 552" />
-  </circle>
-  <circle r="3.2" fill="#34D399" filter="url(#glow-d)">
-    <animateMotion dur="3.1s" begin="0.9s" repeatCount="indefinite" path="M 480 82 H 516 V 120 H 552" />
-  </circle>
+    <!-- Signal paths -->
+    <path d="M 216 108 H 274" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-opacity="0.55" class="flow-s" />
+    <path d="M 518 108 H 554 V 66 H 590" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-opacity="0.55" class="flow-s" />
+    <path d="M 518 108 H 554 V 148 H 590" fill="none" stroke="#C5132D" stroke-width="1.6" stroke-opacity="0.65" class="flow-c" />
 
-  <rect x="22" y="46" width="170" height="72" rx="10" fill="#131C31" stroke="#475569" stroke-width="1.2" class="card-glow-a" />
-  <text x="36" y="71" fill="#93C5FD" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">EDGE &amp; INTEGRATIONS</text>
-  <text x="36" y="91" fill="#E2E8F0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="500">REST · WS · SSE · WhatsApp</text>
-  <text x="36" y="108" fill="#64748B" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10">ZATCA P2 · MS Graph · React</text>
+    <!-- Moving telemetry packets -->
+    <g>
+      <circle r="5.5" fill="#E2E8F0" fill-opacity="0.22"><animateMotion dur="2s" repeatCount="indefinite" path="M 216 108 H 274" /></circle>
+      <circle r="2.6" fill="#F8FAFC"><animateMotion dur="2s" repeatCount="indefinite" path="M 216 108 H 274" /></circle>
+    </g>
+    <g>
+      <circle r="5.5" fill="#E2E8F0" fill-opacity="0.22"><animateMotion dur="2.7s" begin="0.4s" repeatCount="indefinite" path="M 518 108 H 554 V 66 H 590" /></circle>
+      <circle r="2.6" fill="#F8FAFC"><animateMotion dur="2.7s" begin="0.4s" repeatCount="indefinite" path="M 518 108 H 554 V 66 H 590" /></circle>
+    </g>
+    <g>
+      <circle r="6" fill="#C5132D" fill-opacity="0.35"><animateMotion dur="2.9s" begin="0.8s" repeatCount="indefinite" path="M 518 108 H 554 V 148 H 590" /></circle>
+      <circle r="2.8" fill="#FB7185"><animateMotion dur="2.9s" begin="0.8s" repeatCount="indefinite" path="M 518 108 H 554 V 148 H 590" /></circle>
+    </g>
 
-  <rect x="256" y="40" width="224" height="84" rx="10" fill="#13203A" stroke="#38BDF8" stroke-width="1.3" class="card-glow-b" />
-  <text x="272" y="65" fill="#38BDF8" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">PYTHON BACKEND CORE</text>
-  <text x="272" y="87" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">FastAPI · Django · DRF</text>
-  <text x="272" y="107" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5">RBAC · Idempotency · PCI · Audits</text>
+    <!-- Node 1: Edge & Enterprise -->
+    <rect x="24" y="66" width="192" height="84" rx="10" fill="#161922" stroke="#292E3C" stroke-width="1.2" />
+    <text x="38" y="88" class="mono" font-size="9.5" font-weight="600" fill="#9CA3AF" letter-spacing="0.8">INGRESS &amp; CHANNELS</text>
+    <text x="38" y="109" class="sans" font-size="12" font-weight="600" fill="#F3F4F6">REST · WS · SSE · React</text>
+    <text x="38" y="128" class="sans" font-size="10.5" fill="#94A3B8">WhatsApp · ZATCA P2</text>
+    <text x="38" y="142" class="sans" font-size="10.5" fill="#64748B">Microsoft Graph · Nginx</text>
 
-  <rect x="552" y="16" width="326" height="58" rx="10" fill="#131F36" stroke="#38BDF8" stroke-width="1.2" class="card-glow-c" />
-  <text x="568" y="38" fill="#7DD3FC" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">DISTRIBUTED WORKERS &amp; ACID DATA</text>
-  <text x="568" y="58" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11">PostgreSQL (Row/Advisory Locks) · Redis · Celery · Outbox</text>
+    <!-- Node 2: Service Core -->
+    <rect x="274" y="56" width="244" height="104" rx="10" fill="#18171F" stroke="#C5132D" stroke-opacity="0.6" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.4;0.85;0.4" dur="4.5s" repeatCount="indefinite" />
+    </rect>
+    <rect x="274" y="56" width="244" height="2.5" rx="1.25" fill="#C5132D" />
+    <text x="290" y="80" class="mono" font-size="9.5" font-weight="600" fill="#FB7185" letter-spacing="0.8">PYTHON SERVICE CORE</text>
+    <text x="290" y="104" class="sans" font-size="14" font-weight="700" fill="#FFFFFF">FastAPI · Django · DRF</text>
+    <text x="290" y="125" class="sans" font-size="11" fill="#CBD5E1">Multi-Tenant RBAC · API Idempotency</text>
+    <text x="290" y="144" class="sans" font-size="10.5" fill="#94A3B8">PCI Redaction · Prompt Injection Defense</text>
 
-  <rect x="552" y="90" width="326" height="58" rx="10" fill="#112529" stroke="#34D399" stroke-width="1.2" class="card-glow-b" />
-  <text x="568" y="112" fill="#34D399" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">MULTI-LLM, RAG &amp; AGENT ORCHESTRATION</text>
-  <text x="568" y="132" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11">LangGraph · Claude · GPT-4o · Gemini · Groq · HITL</text>
+    <!-- Node 3A: Workers & ACID Storage -->
+    <rect x="590" y="34" width="346" height="64" rx="10" fill="#161922" stroke="#2D3343" stroke-width="1.2" />
+    <text x="606" y="56" class="mono" font-size="9.5" font-weight="600" fill="#E2E8F0" letter-spacing="0.8">DISTRIBUTED WORKERS &amp; ACID DATA</text>
+    <text x="606" y="76" class="sans" font-size="11.5" fill="#CBD5E1">PostgreSQL (Row &amp; Advisory Locks) · Redis · Celery</text>
+    <text x="606" y="90" class="sans" font-size="10" fill="#64748B">Transactional Outbox · 4-Ledger Accounting · Audit Trails</text>
+
+    <!-- Node 3B: AI & Agent Plane -->
+    <rect x="590" y="114" width="346" height="64" rx="10" fill="#1A1419" stroke="#C5132D" stroke-opacity="0.5" stroke-width="1.2" />
+    <text x="606" y="136" class="mono" font-size="9.5" font-weight="600" fill="#FDA4AF" letter-spacing="0.8">PRODUCTION AI &amp; AGENT ORCHESTRATION</text>
+    <text x="606" y="156" class="sans" font-size="11.5" fill="#F3F4F6">LangGraph · Claude · GPT-4o · Gemini · Groq</text>
+    <text x="606" y="170" class="sans" font-size="10" fill="#9CA3AF">Grounded RAG · Vector Search · Durable Checkpoints · HITL</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="958.5" height="194.5" rx="14" fill="none" stroke="#242834" stroke-width="1.5" />
 </svg>

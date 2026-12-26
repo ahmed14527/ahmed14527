@@ -1,146 +1,189 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 245" width="900" height="245" role="img" aria-label="Ahmed Shawky — AI Backend Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="hero-title-l hero-desc-l">
+  <title id="hero-title-l">Ahmed Shawky — Backend &amp; AI Engineer</title>
+  <desc id="hero-desc-l">Distributed Backend Architecture and Production AI Systems portfolio header.</desc>
+
   <defs>
-    <linearGradient id="bg-grad-l" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="bg-l" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="55%" stop-color="#F8FAFC" />
-      <stop offset="100%" stop-color="#EFF6FF" />
+      <stop offset="60%" stop-color="#F8F9FB" />
+      <stop offset="100%" stop-color="#FDF2F4" />
     </linearGradient>
-    <radialGradient id="glow-blue-l" cx="80%" cy="25%" r="55%">
-      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.11" />
-      <stop offset="60%" stop-color="#0EA5E9" stop-opacity="0.03" />
+
+    <radialGradient id="crimson-aura-l" cx="84%" cy="22%" r="52%">
+      <stop offset="0%" stop-color="#C5132D" stop-opacity="0.11" />
+      <stop offset="48%" stop-color="#C5132D" stop-opacity="0.03" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="glow-emerald-l" cx="18%" cy="85%" r="50%">
-      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.09" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
-    </radialGradient>
-    <linearGradient id="accent-line-l" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2563EB" stop-opacity="0" />
-      <stop offset="30%" stop-color="#2563EB" stop-opacity="0.85" />
-      <stop offset="70%" stop-color="#0D9488" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#0D9488" stop-opacity="0" />
+
+    <linearGradient id="name-shimmer-l" x1="0%" y1="0%" x2="100%" y2="0%" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C5132D" stop-opacity="0" />
+      <stop offset="45%" stop-color="#C5132D" stop-opacity="0" />
+      <stop offset="50%" stop-color="#C5132D" stop-opacity="0.32" />
+      <stop offset="55%" stop-color="#C5132D" stop-opacity="0" />
+      <stop offset="100%" stop-color="#C5132D" stop-opacity="0" />
+      <animateTransform attributeName="gradientTransform" type="translate" values="-420 0; 640 0; -420 0" dur="8s" repeatCount="indefinite" />
     </linearGradient>
-    <pattern id="dot-grid-l" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#CBD5E1" opacity="0.65" />
+
+    <linearGradient id="beam-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C5132D" stop-opacity="0" />
+      <stop offset="45%" stop-color="#C5132D" stop-opacity="0.88" />
+      <stop offset="65%" stop-color="#E11D48" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="grid-l" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#0F172A" stroke-opacity="0.045" stroke-width="1" />
     </pattern>
-    <clipPath id="card-clip-l">
-      <rect x="0.5" y="0.5" width="899" height="244" rx="14" ry="14" />
+
+    <clipPath id="hero-clip-l">
+      <rect x="0.75" y="0.75" width="958.5" height="278.5" rx="16" ry="16" />
     </clipPath>
   </defs>
 
   <style>
-    .fade-1 { opacity: 0; animation: riseIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.1s forwards; }
-    .fade-2 { opacity: 0; animation: riseIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.25s forwards; }
-    .fade-3 { opacity: 0; animation: riseIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.4s forwards; }
-    .fade-4 { opacity: 0; animation: riseIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.55s forwards; }
-    .ambient-breathe { animation: breathe 7s ease-in-out infinite; }
-    .status-pulse { animation: pulseRing 2.6s cubic-bezier(0.4, 0, 0.6, 1) infinite; transform-origin: 54px 48px; }
-    .sweep-beam { animation: sweepX 5.5s ease-in-out infinite; }
-    .dash-flow { stroke-dasharray: 6 6; animation: dashMove 1.8s linear infinite; }
-    .dash-flow-slow { stroke-dasharray: 5 7; animation: dashMove 2.6s linear infinite; }
-    .node-breathe { animation: nodePulse 4s ease-in-out infinite; }
-    .node-breathe-delay { animation: nodePulse 4s ease-in-out 1.4s infinite; }
-    .ticker-wrap { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-    .t1 { opacity: 0; animation: slideCycle 16s cubic-bezier(0.4, 0, 0.2, 1) 0s infinite; }
-    .t2 { opacity: 0; animation: slideCycle 16s cubic-bezier(0.4, 0, 0.2, 1) 4s infinite; }
-    .t3 { opacity: 0; animation: slideCycle 16s cubic-bezier(0.4, 0, 0.2, 1) 8s infinite; }
-    .t4 { opacity: 0; animation: slideCycle 16s cubic-bezier(0.4, 0, 0.2, 1) 12s infinite; }
+    .sans { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    .r1 { opacity: 0; animation: rise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.08s forwards; }
+    .r2 { opacity: 0; animation: rise 0.72s cubic-bezier(0.22, 1, 0.36, 1) 0.22s forwards; }
+    .r3 { opacity: 0; animation: rise 0.72s cubic-bezier(0.22, 1, 0.36, 1) 0.36s forwards; }
+    .r4 { opacity: 0; animation: rise 0.78s cubic-bezier(0.22, 1, 0.36, 1) 0.50s forwards; }
+    .aura { animation: breathe 8s ease-in-out infinite; }
+    .dash-a { stroke-dasharray: 5 6; animation: dashMove 2.2s linear infinite; }
+    .dash-b { stroke-dasharray: 4 7; animation: dashMove 2.9s linear infinite; }
+    .sweep { animation: sweepX 6.5s ease-in-out infinite; }
+    .t1 { opacity: 0; animation: tick 16s cubic-bezier(0.4, 0, 0.2, 1) 0s infinite; }
+    .t2 { opacity: 0; animation: tick 16s cubic-bezier(0.4, 0, 0.2, 1) 4s infinite; }
+    .t3 { opacity: 0; animation: tick 16s cubic-bezier(0.4, 0, 0.2, 1) 8s infinite; }
+    .t4 { opacity: 0; animation: tick 16s cubic-bezier(0.4, 0, 0.2, 1) 12s infinite; }
 
-    @keyframes riseIn {
+    @keyframes rise {
       from { opacity: 0; transform: translateY(10px); }
       to { opacity: 1; transform: translateY(0); }
     }
     @keyframes breathe {
-      0%, 100% { opacity: 0.75; }
+      0%, 100% { opacity: 0.72; }
       50% { opacity: 1; }
     }
-    @keyframes pulseRing {
-      0% { transform: scale(1); opacity: 0.7; }
-      70% { transform: scale(2.4); opacity: 0; }
-      100% { transform: scale(2.4); opacity: 0; }
-    }
+    @keyframes dashMove { to { stroke-dashoffset: -22; } }
     @keyframes sweepX {
-      0% { transform: translateX(-320px); opacity: 0; }
-      20% { opacity: 1; }
-      80% { opacity: 1; }
-      100% { transform: translateX(920px); opacity: 0; }
+      0% { transform: translateX(-340px); opacity: 0; }
+      18% { opacity: 1; }
+      82% { opacity: 1; }
+      100% { transform: translateX(980px); opacity: 0; }
     }
-    @keyframes dashMove { to { stroke-dashoffset: -24; } }
-    @keyframes nodePulse {
-      0%, 100% { stroke-opacity: 0.45; }
-      50% { stroke-opacity: 0.95; }
-    }
-    @keyframes slideCycle {
-      0% { opacity: 0; transform: translateY(10px); }
+    @keyframes tick {
+      0% { opacity: 0; transform: translateY(8px); }
       4% { opacity: 1; transform: translateY(0); }
       21% { opacity: 1; transform: translateY(0); }
-      25% { opacity: 0; transform: translateY(-10px); }
-      100% { opacity: 0; transform: translateY(-10px); }
+      25% { opacity: 0; transform: translateY(-8px); }
+      100% { opacity: 0; transform: translateY(-8px); }
     }
     @media (prefers-reduced-motion: reduce) {
-      .fade-1, .fade-2, .fade-3, .fade-4 { opacity: 1; animation: none; }
-      .ambient-breathe, .status-pulse, .sweep-beam, .dash-flow, .dash-flow-slow, .node-breathe, .node-breathe-delay { animation: none; }
+      .r1, .r2, .r3, .r4 { opacity: 1; animation: none; }
+      .aura, .dash-a, .dash-b, .sweep { animation: none; }
       .t1 { opacity: 1; animation: none; }
       .t2, .t3, .t4 { opacity: 0; animation: none; }
     }
   </style>
 
-  <g clip-path="url(#card-clip-l)">
-    <rect width="900" height="245" fill="url(#bg-grad-l)" />
-    <rect width="900" height="245" fill="url(#dot-grid-l)" />
-    <rect width="900" height="245" fill="url(#glow-blue-l)" class="ambient-breathe" />
-    <rect width="900" height="245" fill="url(#glow-emerald-l)" class="ambient-breathe" />
+  <g clip-path="url(#hero-clip-l)">
+    <rect width="960" height="280" fill="url(#bg-l)" />
+    <rect width="960" height="280" fill="url(#grid-l)" />
+    <rect width="960" height="280" fill="url(#crimson-aura-l)" class="aura" />
 
-    <g transform="translate(565, 36)">
-      <path d="M 120 42 H 158 V 86 H 192" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-opacity="0.45" class="dash-flow" />
-      <path d="M 120 134 H 158 V 86 H 192" fill="none" stroke="#0D9488" stroke-width="1.5" stroke-opacity="0.45" class="dash-flow-slow" />
-      <path d="M 298 86 H 318" fill="none" stroke="#4F46E5" stroke-width="1.5" stroke-opacity="0.45" />
-
-      <circle r="3.2" fill="#2563EB">
-        <animateMotion dur="3.1s" repeatCount="indefinite" path="M 120 42 H 158 V 86 H 192" />
-      </circle>
-      <circle r="3.2" fill="#0D9488">
-        <animateMotion dur="3.7s" begin="1.1s" repeatCount="indefinite" path="M 120 134 H 158 V 86 H 192" />
-      </circle>
-
-      <rect x="0" y="20" width="120" height="44" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.2" class="node-breathe" />
-      <text x="13" y="39" fill="#1D4ED8" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600">API SERVICES</text>
-      <text x="13" y="54" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10">FastAPI · Django</text>
-
-      <rect x="0" y="112" width="120" height="44" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.2" class="node-breathe-delay" />
-      <text x="13" y="131" fill="#0F766E" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600">AI &amp; AGENTS</text>
-      <text x="13" y="146" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10">LangGraph · RAG</text>
-
-      <rect x="192" y="60" width="108" height="52" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.2" class="node-breathe" />
-      <text x="204" y="81" fill="#4338CA" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600">PRODUCTION</text>
-      <text x="204" y="96" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10">ACID · Multi-LLM</text>
+    <!-- Architectural corner registration brackets -->
+    <g stroke="#C5132D" stroke-opacity="0.45" stroke-width="1.3" fill="none" stroke-linecap="square">
+      <path d="M 22 38 V 20 H 40" />
+      <path d="M 938 38 V 20 H 920" />
+      <path d="M 22 242 V 260 H 40" />
+      <path d="M 938 242 V 260 H 920" />
     </g>
 
-    <g class="fade-1">
-      <rect x="42" y="34" width="292" height="28" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
-      <circle cx="54" cy="48" r="4" fill="#0D9488" class="status-pulse" />
-      <circle cx="54" cy="48" r="4" fill="#0D9488" />
-      <text x="68" y="52" fill="#334155" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="0.4">AI BACKEND ENGINEER · 3+ YRS PROD</text>
+    <!-- Right-side animated systems & AI orchestration blueprint -->
+    <g transform="translate(598, 46)">
+      <rect x="-12" y="-10" width="346" height="196" rx="12" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2E6EE" stroke-width="1" />
+      <text x="4" y="10" class="mono" font-size="9.5" fill="#64748B" letter-spacing="1.4">SYSTEM TOPOLOGY // PROD</text>
+      <circle cx="316" cy="6" r="3" fill="#059669">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" repeatCount="indefinite" />
+      </circle>
+
+      <path d="M 122 58 H 164 V 104 H 198" fill="none" stroke="#C5132D" stroke-width="1.5" stroke-opacity="0.55" class="dash-a" />
+      <path d="M 122 148 H 164 V 104 H 198" fill="none" stroke="#475569" stroke-width="1.5" stroke-opacity="0.42" class="dash-b" />
+
+      <g>
+        <circle r="6" fill="#C5132D" fill-opacity="0.2">
+          <animateMotion dur="3.2s" repeatCount="indefinite" path="M 122 58 H 164 V 104 H 198" />
+        </circle>
+        <circle r="2.8" fill="#C5132D">
+          <animateMotion dur="3.2s" repeatCount="indefinite" path="M 122 58 H 164 V 104 H 198" />
+        </circle>
+      </g>
+      <g>
+        <circle r="5.5" fill="#334155" fill-opacity="0.16">
+          <animateMotion dur="3.8s" begin="1.3s" repeatCount="indefinite" path="M 122 148 H 164 V 104 H 198" />
+        </circle>
+        <circle r="2.6" fill="#1E293B">
+          <animateMotion dur="3.8s" begin="1.3s" repeatCount="indefinite" path="M 122 148 H 164 V 104 H 198" />
+        </circle>
+      </g>
+
+      <rect x="4" y="34" width="118" height="48" rx="8" fill="#F8F9FB" stroke="#DCE1EA" stroke-width="1.1" />
+      <rect x="4" y="34" width="118" height="2" rx="1" fill="#C5132D" />
+      <text x="16" y="54" class="mono" font-size="9.5" font-weight="600" fill="#B91C1C" letter-spacing="0.5">API CORE</text>
+      <text x="16" y="71" class="sans" font-size="10.5" fill="#1E293B">FastAPI · Django</text>
+
+      <rect x="4" y="124" width="118" height="48" rx="8" fill="#F8F9FB" stroke="#DCE1EA" stroke-width="1.1" />
+      <rect x="4" y="124" width="118" height="2" rx="1" fill="#475569" />
+      <text x="16" y="144" class="mono" font-size="9.5" font-weight="600" fill="#334155" letter-spacing="0.5">AI AGENTS</text>
+      <text x="16" y="161" class="sans" font-size="10.5" fill="#475569">LangGraph · RAG</text>
+
+      <rect x="198" y="74" width="122" height="60" rx="8" fill="#FFF5F6" stroke="#C5132D" stroke-opacity="0.55" stroke-width="1.2">
+        <animate attributeName="stroke-opacity" values="0.35;0.85;0.35" dur="4.2s" repeatCount="indefinite" />
+      </rect>
+      <text x="210" y="96" class="mono" font-size="9.5" font-weight="600" fill="#C5132D" letter-spacing="0.5">PROD RUNTIME</text>
+      <text x="210" y="113" class="sans" font-size="10.5" fill="#0F172A">ACID · Advisory</text>
+      <text x="210" y="126" class="sans" font-size="10" fill="#475569">Multi-LLM · Celery</text>
     </g>
 
-    <text x="42" y="114" fill="#0F172A" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8" class="fade-2">Ahmed Shawky</text>
+    <!-- Left-side Editorial Identity -->
+    <g class="r1">
+      <rect x="44" y="38" width="298" height="26" rx="13" fill="#FFFFFF" stroke="#E2E6EE" stroke-width="1" />
+      <circle cx="58" cy="51" r="6" fill="#C5132D" fill-opacity="0.2">
+        <animate attributeName="r" values="4;8;4" dur="2.6s" repeatCount="indefinite" />
+        <animate attributeName="fill-opacity" values="0.3;0;0.3" dur="2.6s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="58" cy="51" r="3.5" fill="#C5132D" />
+      <text x="72" y="55" class="mono" font-size="10.5" fill="#334155" letter-spacing="0.8">BACKEND &amp; AI ENGINEER · 3+ YRS</text>
+    </g>
 
-    <text x="42" y="146" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" class="fade-3">
-      AI Backend Engineer  ·  Python Distributed Systems  ·  Production LLM &amp; RAG
+    <g class="r2">
+      <text x="44" y="124" class="sans" font-size="46" font-weight="800" fill="#0F1117" letter-spacing="-1.2">Ahmed Shawky</text>
+      <text x="44" y="124" class="sans" font-size="46" font-weight="800" fill="url(#name-shimmer-l)" letter-spacing="-1.2">Ahmed Shawky</text>
+    </g>
+
+    <text x="44" y="156" class="sans r3" font-size="15.5" font-weight="500" fill="#475569">
+      Distributed Backend Architecture  ·  Production AI Systems
     </text>
 
-    <g class="fade-4">
-      <rect x="42" y="170" width="500" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
-      <rect x="42" y="170" width="3" height="36" rx="1.5" fill="#2563EB" />
-      <g class="ticker-wrap" font-size="12.5" font-weight="500" fill="#1E293B">
-        <text x="58" y="193" class="t1">Building Production Python Services, Multi-Agent Workflows &amp; RAG Systems</text>
-        <text x="58" y="193" class="t2">Founder of Careeroo · 5,000+ Users · 15K+ Daily Tasks · 8,300+ Tests</text>
-        <text x="58" y="193" class="t3">Saudi Real Estate ERP/CRM · 4 Financial Ledgers · ZATCA Phase 2 · 4,000+ Tests</text>
-        <text x="58" y="193" class="t4">FastAPI · Django · PostgreSQL · Redis · Celery · LangGraph · Multi-LLM Routing</text>
-      </g>
+    <g class="r4">
+      <rect x="44" y="182" width="514" height="40" rx="8" fill="#FFFFFF" stroke="#DCE1EA" stroke-width="1" />
+      <rect x="44" y="182" width="3.5" height="40" rx="1.75" fill="#C5132D" />
+      <text x="60" y="206" class="sans" font-size="12.5" font-weight="500" fill="#1E293B">
+        <tspan class="t1">Transactional Python APIs · FastAPI · Django · PostgreSQL · Redis · Celery</tspan>
+      </text>
+      <text x="60" y="206" class="sans" font-size="12.5" font-weight="500" fill="#1E293B">
+        <tspan class="t2">Founder of Careeroo · 5,000+ Users · 15K+ Daily Tasks · 8,300+ Tests</tspan>
+      </text>
+      <text x="60" y="206" class="sans" font-size="12.5" font-weight="500" fill="#1E293B">
+        <tspan class="t3">Saudi ERP/CRM · 4 Ledgers · ZATCA Phase 2 · WhatsApp AI · 4,000+ Tests</tspan>
+      </text>
+      <text x="60" y="206" class="sans" font-size="12.5" font-weight="500" fill="#1E293B">
+        <tspan class="t4">LangGraph Multi-Agent Orchestration · Grounded RAG · Multi-LLM Failover</tspan>
+      </text>
     </g>
 
-    <rect x="0" y="242" width="320" height="3" fill="url(#accent-line-l)" class="sweep-beam" />
+    <rect x="0" y="277" width="340" height="3" fill="url(#beam-l)" class="sweep" />
   </g>
-  <rect x="0.75" y="0.75" width="898.5" height="243.5" rx="14" ry="14" fill="none" stroke="#E2E8F0" stroke-width="1.5" />
+
+  <rect x="0.75" y="0.75" width="958.5" height="278.5" rx="16" ry="16" fill="none" stroke="#E2E6EE" stroke-width="1.5" />
 </svg>
