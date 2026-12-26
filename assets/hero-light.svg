@@ -1,33 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 245" width="900" height="245" role="img" aria-label="Ahmed Shawky — Backend and AI Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 245" width="900" height="245" role="img" aria-label="Ahmed Shawky — AI Backend Engineer">
   <defs>
     <linearGradient id="bg-grad-l" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF" />
       <stop offset="55%" stop-color="#F8FAFC" />
       <stop offset="100%" stop-color="#EFF6FF" />
     </linearGradient>
-
     <radialGradient id="glow-blue-l" cx="80%" cy="25%" r="55%">
       <stop offset="0%" stop-color="#2563EB" stop-opacity="0.11" />
       <stop offset="60%" stop-color="#0EA5E9" stop-opacity="0.03" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </radialGradient>
-
     <radialGradient id="glow-emerald-l" cx="18%" cy="85%" r="50%">
       <stop offset="0%" stop-color="#0D9488" stop-opacity="0.09" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </radialGradient>
-
     <linearGradient id="accent-line-l" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#2563EB" stop-opacity="0" />
       <stop offset="30%" stop-color="#2563EB" stop-opacity="0.85" />
       <stop offset="70%" stop-color="#0D9488" stop-opacity="0.85" />
       <stop offset="100%" stop-color="#0D9488" stop-opacity="0" />
     </linearGradient>
-
     <pattern id="dot-grid-l" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#CBD5E1" opacity="0.65" />
     </pattern>
-
     <clipPath id="card-clip-l">
       <rect x="0.5" y="0.5" width="899" height="244" rx="14" ry="14" />
     </clipPath>
@@ -38,7 +33,6 @@
     .fade-2 { opacity: 0; animation: riseIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.25s forwards; }
     .fade-3 { opacity: 0; animation: riseIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.4s forwards; }
     .fade-4 { opacity: 0; animation: riseIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.55s forwards; }
-
     .ambient-breathe { animation: breathe 7s ease-in-out infinite; }
     .status-pulse { animation: pulseRing 2.6s cubic-bezier(0.4, 0, 0.6, 1) infinite; transform-origin: 54px 48px; }
     .sweep-beam { animation: sweepX 5.5s ease-in-out infinite; }
@@ -46,7 +40,6 @@
     .dash-flow-slow { stroke-dasharray: 5 7; animation: dashMove 2.6s linear infinite; }
     .node-breathe { animation: nodePulse 4s ease-in-out infinite; }
     .node-breathe-delay { animation: nodePulse 4s ease-in-out 1.4s infinite; }
-
     .ticker-wrap { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
     .t1 { opacity: 0; animation: slideCycle 16s cubic-bezier(0.4, 0, 0.2, 1) 0s infinite; }
     .t2 { opacity: 0; animation: slideCycle 16s cubic-bezier(0.4, 0, 0.2, 1) 4s infinite; }
@@ -72,9 +65,7 @@
       80% { opacity: 1; }
       100% { transform: translateX(920px); opacity: 0; }
     }
-    @keyframes dashMove {
-      to { stroke-dashoffset: -24; }
-    }
+    @keyframes dashMove { to { stroke-dashoffset: -24; } }
     @keyframes nodePulse {
       0%, 100% { stroke-opacity: 0.45; }
       50% { stroke-opacity: 0.95; }
@@ -100,63 +91,56 @@
     <rect width="900" height="245" fill="url(#glow-blue-l)" class="ambient-breathe" />
     <rect width="900" height="245" fill="url(#glow-emerald-l)" class="ambient-breathe" />
 
-    <!-- Right-side subtle animated backend & AI telemetry circuit -->
     <g transform="translate(565, 36)">
-      <path d="M 118 42 H 158 V 86 H 192" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-opacity="0.45" class="dash-flow" />
-      <path d="M 118 134 H 158 V 86 H 192" fill="none" stroke="#0D9488" stroke-width="1.5" stroke-opacity="0.45" class="dash-flow-slow" />
-      <path d="M 294 86 H 316" fill="none" stroke="#4F46E5" stroke-width="1.5" stroke-opacity="0.45" />
+      <path d="M 120 42 H 158 V 86 H 192" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-opacity="0.45" class="dash-flow" />
+      <path d="M 120 134 H 158 V 86 H 192" fill="none" stroke="#0D9488" stroke-width="1.5" stroke-opacity="0.45" class="dash-flow-slow" />
+      <path d="M 298 86 H 318" fill="none" stroke="#4F46E5" stroke-width="1.5" stroke-opacity="0.45" />
 
       <circle r="3.2" fill="#2563EB">
-        <animateMotion dur="3.2s" repeatCount="indefinite" path="M 118 42 H 158 V 86 H 192" />
+        <animateMotion dur="3.1s" repeatCount="indefinite" path="M 120 42 H 158 V 86 H 192" />
       </circle>
       <circle r="3.2" fill="#0D9488">
-        <animateMotion dur="3.8s" begin="1.1s" repeatCount="indefinite" path="M 118 134 H 158 V 86 H 192" />
+        <animateMotion dur="3.7s" begin="1.1s" repeatCount="indefinite" path="M 120 134 H 158 V 86 H 192" />
       </circle>
 
-      <rect x="0" y="20" width="118" height="44" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.2" class="node-breathe" />
-      <text x="14" y="39" fill="#1D4ED8" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600">API ENGINE</text>
-      <text x="14" y="54" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10">Django · FastAPI</text>
+      <rect x="0" y="20" width="120" height="44" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.2" class="node-breathe" />
+      <text x="13" y="39" fill="#1D4ED8" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600">API SERVICES</text>
+      <text x="13" y="54" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10">FastAPI · Django</text>
 
-      <rect x="0" y="112" width="118" height="44" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.2" class="node-breathe-delay" />
-      <text x="14" y="131" fill="#0F766E" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600">AI PIPELINE</text>
-      <text x="14" y="146" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10">RAG · LLM · Agents</text>
+      <rect x="0" y="112" width="120" height="44" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.2" class="node-breathe-delay" />
+      <text x="13" y="131" fill="#0F766E" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600">AI &amp; AGENTS</text>
+      <text x="13" y="146" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10">LangGraph · RAG</text>
 
-      <rect x="192" y="60" width="106" height="52" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.2" class="node-breathe" />
-      <text x="205" y="81" fill="#4338CA" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600">PRODUCTION</text>
-      <text x="205" y="96" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10">ACID · Async</text>
+      <rect x="192" y="60" width="108" height="52" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.2" class="node-breathe" />
+      <text x="204" y="81" fill="#4338CA" font-family="'SFMono-Regular', Consolas, monospace" font-size="10" font-weight="600">PRODUCTION</text>
+      <text x="204" y="96" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10">ACID · Multi-LLM</text>
     </g>
 
-    <!-- Status Pill -->
     <g class="fade-1">
-      <rect x="42" y="34" width="218" height="28" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+      <rect x="42" y="34" width="292" height="28" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
       <circle cx="54" cy="48" r="4" fill="#0D9488" class="status-pulse" />
       <circle cx="54" cy="48" r="4" fill="#0D9488" />
-      <text x="68" y="52" fill="#334155" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" letter-spacing="0.4">BACKEND &amp; AI SYSTEMS</text>
+      <text x="68" y="52" fill="#334155" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="0.4">AI BACKEND ENGINEER · 3+ YRS PROD</text>
     </g>
 
-    <!-- Name -->
     <text x="42" y="114" fill="#0F172A" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8" class="fade-2">Ahmed Shawky</text>
 
-    <!-- Subtitle -->
-    <text x="42" y="146" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" class="fade-3">
-      Backend &amp; AI Engineer  ·  Distributed Architecture  ·  Production AI
+    <text x="42" y="146" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" class="fade-3">
+      AI Backend Engineer  ·  Python Distributed Systems  ·  Production LLM &amp; RAG
     </text>
 
-    <!-- Smoothly transitioning capability ticker -->
     <g class="fade-4">
-      <rect x="42" y="170" width="495" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+      <rect x="42" y="170" width="500" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
       <rect x="42" y="170" width="3" height="36" rx="1.5" fill="#2563EB" />
-      <g class="ticker-wrap" font-size="13" font-weight="500" fill="#1E293B">
-        <text x="58" y="193" class="t1">Building Scalable Backend Systems &amp; Production-Ready AI Applications</text>
-        <text x="58" y="193" class="t2">Transactional Python APIs · Django · DRF · FastAPI · PostgreSQL · Redis</text>
-        <text x="58" y="193" class="t3">Grounded RAG Pipelines · Semantic Retrieval · Failure-Aware LLM Systems</text>
-        <text x="58" y="193" class="t4">Concurrency Safety · Lock Ordering · Idempotency · Automated Verification</text>
+      <g class="ticker-wrap" font-size="12.5" font-weight="500" fill="#1E293B">
+        <text x="58" y="193" class="t1">Building Production Python Services, Multi-Agent Workflows &amp; RAG Systems</text>
+        <text x="58" y="193" class="t2">Founder of Careeroo · 5,000+ Users · 15K+ Daily Tasks · 8,300+ Tests</text>
+        <text x="58" y="193" class="t3">Saudi Real Estate ERP/CRM · 4 Financial Ledgers · ZATCA Phase 2 · 4,000+ Tests</text>
+        <text x="58" y="193" class="t4">FastAPI · Django · PostgreSQL · Redis · Celery · LangGraph · Multi-LLM Routing</text>
       </g>
     </g>
 
-    <!-- Sweeping bottom accent beam -->
     <rect x="0" y="242" width="320" height="3" fill="url(#accent-line-l)" class="sweep-beam" />
   </g>
-
   <rect x="0.75" y="0.75" width="898.5" height="243.5" rx="14" ry="14" fill="none" stroke="#E2E8F0" stroke-width="1.5" />
 </svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 108" width="900" height="108" role="img" aria-label="Production Engineering Impact Highlights">
+  <defs>
+    <linearGradient id="m-bg-d" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111C31" />
+      <stop offset="100%" stop-color="#0D1424" />
+    </linearGradient>
+    <linearGradient id="bar-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+    <linearGradient id="bar-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#2DD4BF" />
+    </linearGradient>
+    <linearGradient id="bar-3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+    <linearGradient id="bar-4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .c1 { opacity: 0; animation: cardIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.08s forwards; }
+    .c2 { opacity: 0; animation: cardIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.2s forwards; }
+    .c3 { opacity: 0; animation: cardIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.32s forwards; }
+    .c4 { opacity: 0; animation: cardIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.44s forwards; }
+    .glow-1 { animation: accentPulse 5s ease-in-out 0s infinite; }
+    .glow-2 { animation: accentPulse 5s ease-in-out 1.25s infinite; }
+    .glow-3 { animation: accentPulse 5s ease-in-out 2.5s infinite; }
+    .glow-4 { animation: accentPulse 5s ease-in-out 3.75s infinite; }
+    @keyframes cardIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes accentPulse {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .c1, .c2, .c3, .c4 { opacity: 1; animation: none; }
+      .glow-1, .glow-2, .glow-3, .glow-4 { animation: none; opacity: 0.9; }
+    }
+  </style>
+
+  <!-- Card 1 -->
+  <g class="c1">
+    <rect x="2" y="4" width="212" height="100" rx="10" fill="url(#m-bg-d)" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="2" y="4" width="212" height="3" rx="1.5" fill="url(#bar-1)" class="glow-1" />
+    <text x="18" y="39" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="700">5,000+</text>
+    <text x="18" y="61" fill="#38BDF8" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">CAREEROO USERS</text>
+    <text x="18" y="82" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11">15K+ daily tasks · 10 containers</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g class="c2">
+    <rect x="230" y="4" width="212" height="100" rx="10" fill="url(#m-bg-d)" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="230" y="4" width="212" height="3" rx="1.5" fill="url(#bar-2)" class="glow-2" />
+    <text x="246" y="39" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="700">12,300+</text>
+    <text x="246" y="61" fill="#34D399" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">AUTOMATED TESTS</text>
+    <text x="246" y="82" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11">8.3K Careeroo · 4K Aouj ERP</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g class="c3">
+    <rect x="458" y="4" width="212" height="100" rx="10" fill="url(#m-bg-d)" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="458" y="4" width="212" height="3" rx="1.5" fill="url(#bar-3)" class="glow-3" />
+    <text x="474" y="39" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="700">57 APIs</text>
+    <text x="474" y="61" fill="#A5B4FC" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">SAUDI ERP · ZATCA P2</text>
+    <text x="474" y="82" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11">4 ledgers · 7+ tools unified</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g class="c4">
+    <rect x="686" y="4" width="212" height="100" rx="10" fill="url(#m-bg-d)" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="686" y="4" width="212" height="3" rx="1.5" fill="url(#bar-4)" class="glow-4" />
+    <text x="702" y="39" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="700">85% AI</text>
+    <text x="702" y="61" fill="#FBBF24" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">DISPUTE RESOLUTION</text>
+    <text x="702" y="82" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11">7 LangGraph subgraphs · 1–2s</text>
+  </g>
+</svg>
