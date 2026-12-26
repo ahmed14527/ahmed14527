@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="900" height="72" role="img" aria-label="Ahmed Shawky — Backend and AI Engineering Portfolio">
+  <defs>
+    <linearGradient id="f-bg-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1120" />
+    </linearGradient>
+    <linearGradient id="f-wave-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25" />
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.25" />
+    </linearGradient>
+    <clipPath id="f-clip-d">
+      <rect x="0.5" y="0.5" width="899" height="71" rx="12" />
+    </clipPath>
+  </defs>
+  <style>
+    .wave-1 { animation: drift 9s ease-in-out infinite alternate; }
+    .wave-2 { animation: driftRev 11s ease-in-out infinite alternate; }
+    @keyframes drift {
+      from { transform: translateX(-30px); }
+      to { transform: translateX(30px); }
+    }
+    @keyframes driftRev {
+      from { transform: translateX(30px); }
+      to { transform: translateX(-30px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .wave-1, .wave-2 { animation: none; }
+    }
+  </style>
+  <g clip-path="url(#f-clip-d)">
+    <rect width="900" height="72" fill="url(#f-bg-d)" />
+    <path d="M-40,56 C180,26 360,72 540,42 C720,12 820,58 940,36 L940,76 L-40,76 Z" fill="url(#f-wave-d)" opacity="0.55" class="wave-1" />
+    <path d="M-40,62 C210,36 420,76 620,46 C760,26 850,56 940,44 L940,76 L-40,76 Z" fill="url(#f-wave-d)" opacity="0.35" class="wave-2" />
+    <text x="450" y="34" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600" letter-spacing="0.3">
+      Engineered for Reliability · Built for Production
+    </text>
+    <text x="450" y="53" text-anchor="middle" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="0.4">
+      PYTHON · DJANGO · FASTAPI · POSTGRESQL · REDIS · PRODUCTION AI
+    </text>
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="70.5" rx="12" fill="none" stroke="#1E293B" stroke-width="1.5" />
+</svg>

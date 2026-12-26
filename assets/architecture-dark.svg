@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 164" width="900" height="164" role="img" aria-label="Production Backend and AI System Architecture Flow">
+  <defs>
+    <linearGradient id="arch-bg-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1321" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0D1321" />
+    </linearGradient>
+    <filter id="glow-d" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .flow-line { stroke-dasharray: 5 5; animation: flowDash 1.6s linear infinite; }
+    .flow-line-slow { stroke-dasharray: 5 6; animation: flowDash 2.2s linear infinite; }
+    .card-glow-a { animation: borderPulse 4.2s ease-in-out infinite; }
+    .card-glow-b { animation: borderPulse 4.2s ease-in-out 1.4s infinite; }
+    .card-glow-c { animation: borderPulse 4.2s ease-in-out 2.8s infinite; }
+    @keyframes flowDash {
+      to { stroke-dashoffset: -20; }
+    }
+    @keyframes borderPulse {
+      0%, 100% { stroke-opacity: 0.4; }
+      50% { stroke-opacity: 0.95; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .flow-line, .flow-line-slow, .card-glow-a, .card-glow-b, .card-glow-c { animation: none; }
+    }
+  </style>
+
+  <rect x="0.75" y="0.75" width="898.5" height="162.5" rx="12" fill="url(#arch-bg-d)" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Flow connectors -->
+  <path d="M 192 82 H 264" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-opacity="0.5" class="flow-line" />
+  <path d="M 484 82 H 526 V 44 H 568" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-opacity="0.5" class="flow-line" />
+  <path d="M 484 82 H 526 V 120 H 568" fill="none" stroke="#34D399" stroke-width="1.6" stroke-opacity="0.5" class="flow-line-slow" />
+
+  <!-- Animated packets -->
+  <circle r="3.2" fill="#38BDF8" filter="url(#glow-d)">
+    <animateMotion dur="2s" repeatCount="indefinite" path="M 192 82 H 264" />
+  </circle>
+  <circle r="3.2" fill="#38BDF8" filter="url(#glow-d)">
+    <animateMotion dur="2.6s" begin="0.5s" repeatCount="indefinite" path="M 484 82 H 526 V 44 H 568" />
+  </circle>
+  <circle r="3.2" fill="#34D399" filter="url(#glow-d)">
+    <animateMotion dur="3.1s" begin="0.9s" repeatCount="indefinite" path="M 484 82 H 526 V 120 H 568" />
+  </circle>
+
+  <!-- Node 1: Clients & Edge -->
+  <rect x="26" y="46" width="166" height="72" rx="10" fill="#131C31" stroke="#475569" stroke-width="1.2" class="card-glow-a" />
+  <text x="42" y="72" fill="#93C5FD" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600">EDGE &amp; TRANSPORT</text>
+  <text x="42" y="92" fill="#E2E8F0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="500">REST · SSE · WebSockets</text>
+  <text x="42" y="108" fill="#64748B" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5">Nginx · JWT · Rate Limits</text>
+
+  <!-- Node 2: Core API Layer -->
+  <rect x="264" y="40" width="220" height="84" rx="10" fill="#13203A" stroke="#38BDF8" stroke-width="1.3" class="card-glow-b" />
+  <text x="282" y="66" fill="#38BDF8" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600">PYTHON BACKEND CORE</text>
+  <text x="282" y="88" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Django · DRF · FastAPI</text>
+  <text x="282" y="108" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11">Service Boundaries · RBAC · Idempotency</text>
+
+  <!-- Node 3A: Distributed & Transactional Data -->
+  <rect x="568" y="16" width="306" height="58" rx="10" fill="#131F36" stroke="#38BDF8" stroke-width="1.2" class="card-glow-c" />
+  <text x="584" y="38" fill="#7DD3FC" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">ASYNC WORKERS &amp; ACID STORAGE</text>
+  <text x="584" y="58" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5">PostgreSQL · Redis · Celery · Row Locks</text>
+
+  <!-- Node 3B: Production AI Engine -->
+  <rect x="568" y="90" width="306" height="58" rx="10" fill="#112529" stroke="#34D399" stroke-width="1.2" class="card-glow-b" />
+  <text x="584" y="112" fill="#34D399" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">PRODUCTION AI &amp; RAG PIPELINE</text>
+  <text x="584" y="132" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5">ChromaDB · Embeddings · Grounded LLMs · Escalation</text>
+</svg>

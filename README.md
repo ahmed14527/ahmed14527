@@ -1,12 +1,12 @@
 <div align="center">
 
-# Ahmed Shawky
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Ahmed Shawky — Backend & AI Engineer" src="./assets/hero-dark.svg" width="100%">
+</picture>
 
-**Backend & AI Engineer · Distributed Backend Architecture · Production AI Systems**
-
-### Building Scalable Backend Systems & Production-Ready AI Applications
-
-Designing transactional Python APIs, asynchronous worker pipelines, and citation-grounded LLM applications engineered for reliability under real-world concurrency.
+<br />
 
 <p>
   <a href="https://linkedin.com/in/ahmed-bin-shawky"><img src="https://img.shields.io/badge/LinkedIn-ahmed--bin--shawky-0A66C2?style=flat-square&labelColor=1F2937" alt="LinkedIn: ahmed-bin-shawky" /></a>
@@ -14,14 +14,9 @@ Designing transactional Python APIs, asynchronous worker pipelines, and citation
   <a href="https://github.com/ahmed14527"><img src="https://img.shields.io/badge/GitHub-ahmed14527-374151?style=flat-square&labelColor=1F2937" alt="GitHub: ahmed14527" /></a>
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/Based_in-Egypt-374151?style=flat-square&labelColor=1F2937" alt="Based in Egypt" />
-  <img src="https://img.shields.io/badge/Open_to-Relocation_%28USA_%2F_UAE%29_%C2%B7_Remote_Worldwide-0F766E?style=flat-square&labelColor=1F2937" alt="Open to Relocation (USA / UAE) and Remote Worldwide" />
-</p>
-
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## Engineering Overview
 
@@ -29,7 +24,15 @@ I engineer backend platforms and production AI applications where **correctness,
 
 On the AI side, I focus strictly on **production AI engineering**—designing retrieval-augmented generation (RAG) pipelines, semantic search, structured extraction workflows, confidence-gated human escalation, and agentic tool-calling integrations that behave safely when models are slow, uncertain, or off-topic. Across both domains, I build systems with clean service boundaries, explicit failure modes, automated verification, and containerized deployments.
 
----
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg">
+    <img alt="Production Backend and AI System Architecture" src="./assets/architecture-dark.svg" width="100%">
+  </picture>
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## Engineering Capabilities
 
@@ -41,7 +44,7 @@ On the AI side, I focus strictly on **production AI engineering**—designing re
 | **Testing, Reliability & Engineering Quality** | `pytest`, `unittest`, Mocked LLM/Embedding Integration Testing, Multi-Process Concurrency Testing, Randomized Oracle Verification, Mutation Testing, Service & Repository Layer Architecture, Rate Limiting & Throttling |
 | **DevOps, Deployment & Infrastructure** | Docker, Docker Compose (Multi-Stage & Non-Root Builds), Nginx Reverse Proxy, Gunicorn, Daphne, Uvicorn, GitHub Actions (CI/CD), Linux, Health & Readiness Probes, Structured Logging, AWS |
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## Selected Engineering Projects
 
@@ -113,7 +116,7 @@ On the AI side, I focus strictly on **production AI engineering**—designing re
 | **[Django Org Manager](https://github.com/ahmed14527/django-org-manager)** | Multi-tenant SaaS organization backend with tenant-scoped RBAC, PostgreSQL GIN full-text search, structured audit trails, an AI audit-log query endpoint, and `pytest` coverage. | `Django` · `DRF` · `PostgreSQL` · `JWT` · `Docker` · `pytest` |
 | **[Real-Estate Ingestion Service](https://github.com/ahmed14527/-real-estate-platform)** | Bilingual (AR/EN) free-text listing ingestion API using LLM structured extraction, natural-language query parsing, phone normalization, and `select_for_update()` transactional deduplication with ±1 m² range tolerance. | `Django` · `DRF` · `PostgreSQL` · `Groq LLM` · `Docker` |
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## Engineering Philosophy
 
@@ -123,7 +126,7 @@ On the AI side, I focus strictly on **production AI engineering**—designing re
 - **Verification as Architecture:** Isolate business logic from HTTP transport so invariants can be verified continuously via unit, integration, concurrency, oracle, and mutation testing.
 - **Security & Observability by Default:** Design endpoints with least-privilege RBAC, strict tenant isolation, scoped rate limiting, health/readiness probes, and structured logging from the first commit.
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## GitHub Activity
 
@@ -133,12 +136,22 @@ On the AI side, I focus strictly on **production AI engineering**—designing re
   </a>
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## Contact & Opportunities
 
-I am open to **Backend Engineer**, **Python Backend Engineer**, and **AI Systems Engineer** opportunities with high-bar engineering teams—**open to relocation (USA / UAE) and remote roles worldwide**.
+I am open to **Backend Engineer**, **Python Backend Engineer**, and **AI Systems Engineer** opportunities with high-bar engineering teams.
 
 - **LinkedIn:** [linkedin.com/in/ahmed-bin-shawky](https://linkedin.com/in/ahmed-bin-shawky)
 - **Email:** [ahmed890magdy@gmail.com](mailto:ahmed890magdy@gmail.com)
 - **GitHub:** [github.com/ahmed14527](https://github.com/ahmed14527)
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+    <img alt="Ahmed Shawky — Engineered for Reliability, Built for Production" src="./assets/footer-dark.svg" width="100%">
+  </picture>
+</div>
