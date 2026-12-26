@@ -8,14 +8,8 @@
 
 <br />
 
-<p>
-  <a href="https://linkedin.com/in/ahmed-bin-shawky"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg"><img alt="LinkedIn: ahmed-bin-shawky" src="./assets/btn-linkedin-dark.svg" height="36"></picture></a>
-  &nbsp;
-  <a href="mailto:ahmed890magdy@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg"><img alt="Email: ahmed890magdy@gmail.com" src="./assets/btn-email-dark.svg" height="36"></picture></a>
-  &nbsp;
-  <a href="https://github.com/ahmed14527"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-github-light.svg"><img alt="GitHub: ahmed14527" src="./assets/btn-github-dark.svg" height="36"></picture></a>
-  &nbsp;
-  <a href="https://careeroo.tech/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-careeroo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-careeroo-light.svg"><img alt="Careeroo Live AI Platform" src="./assets/btn-careeroo-dark.svg" height="36"></picture></a>
+<p align="center">
+  <a href="https://linkedin.com/in/ahmed-bin-shawky"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg"><img alt="LinkedIn: ahmed-bin-shawky" src="./assets/btn-linkedin-dark.svg" height="36"></picture></a>&nbsp;&nbsp;<a href="mailto:ahmed890magdy@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg"><img alt="Email: ahmed890magdy@gmail.com" src="./assets/btn-email-dark.svg" height="36"></picture></a>&nbsp;&nbsp;<a href="https://github.com/ahmed14527"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-github-light.svg"><img alt="GitHub: ahmed14527" src="./assets/btn-github-dark.svg" height="36"></picture></a>&nbsp;&nbsp;<a href="https://careeroo.tech/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-careeroo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-careeroo-light.svg"><img alt="Careeroo Live AI Platform" src="./assets/btn-careeroo-dark.svg" height="36"></picture></a>
 </p>
 
 <picture>

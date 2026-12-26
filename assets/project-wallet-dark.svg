@@ -20,21 +20,23 @@
     <rect width="472" height="168" fill="url(#pw-grid-d)" />
     <rect x="0" y="0" width="472" height="2.5" fill="#C5132D" />
 
-    <!-- Lock hierarchy / ledger stack motif -->
-    <g transform="translate(348, 36)">
-      <rect x="6" y="4" width="90" height="22" rx="5" fill="#181C26" stroke="#475569" stroke-width="1.1" />
-      <text x="51" y="19" text-anchor="middle" class="mono" font-size="8.5" fill="#CBD5E1">1. KEY LOCK</text>
-      <rect x="6" y="36" width="90" height="22" rx="5" fill="#181C26" stroke="#94A3B8" stroke-width="1.1" />
-      <text x="51" y="51" text-anchor="middle" class="mono" font-size="8.5" fill="#E2E8F0">2. SORTED ACCT</text>
-      <rect x="6" y="68" width="90" height="22" rx="5" fill="#23151B" stroke="#C5132D" stroke-width="1.2">
-        <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.2s" repeatCount="indefinite" />
-      </rect>
-      <text x="51" y="83" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#FDA4AF">3. ATOMIC SWAP</text>
-      <line x1="51" y1="26" x2="51" y2="36" stroke="#64748B" stroke-width="1.2" />
-      <line x1="51" y1="58" x2="51" y2="68" stroke="#C5132D" stroke-width="1.2" />
-      <circle cx="51" r="2.6" fill="#FB7185">
+    <!-- Lock hierarchy / ledger stack motif (signal rail cleanly left of boxes) -->
+    <g transform="translate(342, 36)">
+      <line x1="2" y1="15" x2="2" y2="79" stroke="#C5132D" stroke-opacity="0.5" stroke-width="1.4" />
+      <line x1="2" y1="15" x2="12" y2="15" stroke="#475569" stroke-width="1.2" />
+      <line x1="2" y1="47" x2="12" y2="47" stroke="#94A3B8" stroke-width="1.2" />
+      <line x1="2" y1="79" x2="12" y2="79" stroke="#C5132D" stroke-width="1.2" />
+      <circle cx="2" r="2.8" fill="#FB7185">
         <animate attributeName="cy" values="15;79;15" dur="4s" repeatCount="indefinite" />
       </circle>
+      <rect x="12" y="4" width="94" height="22" rx="5" fill="#181C26" stroke="#475569" stroke-width="1.1" />
+      <text x="59" y="19" text-anchor="middle" class="mono" font-size="8.5" fill="#CBD5E1">1. KEY LOCK</text>
+      <rect x="12" y="36" width="94" height="22" rx="5" fill="#181C26" stroke="#94A3B8" stroke-width="1.1" />
+      <text x="59" y="51" text-anchor="middle" class="mono" font-size="8.5" fill="#E2E8F0">2. SORTED ACCT</text>
+      <rect x="12" y="68" width="94" height="22" rx="5" fill="#23151B" stroke="#C5132D" stroke-width="1.2">
+        <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.2s" repeatCount="indefinite" />
+      </rect>
+      <text x="59" y="83" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#FDA4AF">3. ATOMIC SWAP</text>
     </g>
 
     <text x="22" y="28" class="mono" font-size="9.5" font-weight="600" fill="#FB7185" letter-spacing="1.2">04 // CONCURRENCY LEDGER</text>

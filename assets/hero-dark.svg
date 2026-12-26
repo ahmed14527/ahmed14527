@@ -61,23 +61,15 @@
   <style>
     .sans { font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
-    .r1 { opacity: 0; animation: rise 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.08s forwards; }
-    .r2 { opacity: 0; animation: rise 0.72s cubic-bezier(0.22, 1, 0.36, 1) 0.22s forwards; }
-    .r3 { opacity: 0; animation: rise 0.72s cubic-bezier(0.22, 1, 0.36, 1) 0.36s forwards; }
-    .r4 { opacity: 0; animation: rise 0.78s cubic-bezier(0.22, 1, 0.36, 1) 0.50s forwards; }
     .aura { animation: breathe 8s ease-in-out infinite; }
     .dash-a { stroke-dasharray: 5 6; animation: dashMove 2.2s linear infinite; }
     .dash-b { stroke-dasharray: 4 7; animation: dashMove 2.9s linear infinite; }
     .sweep { animation: sweepX 6.5s ease-in-out infinite; }
-    .t1 { opacity: 0; animation: tick 16s cubic-bezier(0.4, 0, 0.2, 1) 0s infinite; }
-    .t2 { opacity: 0; animation: tick 16s cubic-bezier(0.4, 0, 0.2, 1) 4s infinite; }
-    .t3 { opacity: 0; animation: tick 16s cubic-bezier(0.4, 0, 0.2, 1) 8s infinite; }
-    .t4 { opacity: 0; animation: tick 16s cubic-bezier(0.4, 0, 0.2, 1) 12s infinite; }
+    .t1 { animation: tickFirst 16s cubic-bezier(0.4, 0, 0.2, 1) 0s infinite; }
+    .t2 { opacity: 0; animation: tickNext 16s cubic-bezier(0.4, 0, 0.2, 1) 4s infinite; }
+    .t3 { opacity: 0; animation: tickNext 16s cubic-bezier(0.4, 0, 0.2, 1) 8s infinite; }
+    .t4 { opacity: 0; animation: tickNext 16s cubic-bezier(0.4, 0, 0.2, 1) 12s infinite; }
 
-    @keyframes rise {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
     @keyframes breathe {
       0%, 100% { opacity: 0.72; }
       50% { opacity: 1; }
@@ -89,15 +81,18 @@
       82% { opacity: 1; }
       100% { transform: translateX(980px); opacity: 0; }
     }
-    @keyframes tick {
-      0% { opacity: 0; transform: translateY(8px); }
-      4% { opacity: 1; transform: translateY(0); }
-      21% { opacity: 1; transform: translateY(0); }
-      25% { opacity: 0; transform: translateY(-8px); }
-      100% { opacity: 0; transform: translateY(-8px); }
+    @keyframes tickFirst {
+      0%, 21% { opacity: 1; transform: translateY(0); }
+      25% { opacity: 0; transform: translateY(-7px); }
+      96% { opacity: 0; transform: translateY(7px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes tickNext {
+      0% { opacity: 0; transform: translateY(7px); }
+      4%, 21% { opacity: 1; transform: translateY(0); }
+      25%, 100% { opacity: 0; transform: translateY(-7px); }
     }
     @media (prefers-reduced-motion: reduce) {
-      .r1, .r2, .r3, .r4 { opacity: 1; animation: none; }
       .aura, .dash-a, .dash-b, .sweep { animation: none; }
       .t1 { opacity: 1; animation: none; }
       .t2, .t3, .t4 { opacity: 0; animation: none; }
@@ -110,10 +105,8 @@
     <rect width="960" height="280" fill="url(#crimson-aura-d)" class="aura" />
     <rect width="960" height="280" fill="url(#graphite-aura-d)" class="aura" />
 
-    <!-- Specular top hairline -->
     <rect x="0" y="0.75" width="960" height="1.5" fill="url(#top-sheen-d)" />
 
-    <!-- Architectural corner registration brackets -->
     <g stroke="#C5132D" stroke-opacity="0.55" stroke-width="1.3" fill="none" stroke-linecap="square">
       <path d="M 22 38 V 20 H 40" />
       <path d="M 938 38 V 20 H 920" />
@@ -123,18 +116,16 @@
 
     <!-- Right-side animated systems & AI orchestration blueprint -->
     <g transform="translate(598, 46)">
-      <!-- Subtle backdrop glass panel -->
       <rect x="-12" y="-10" width="346" height="196" rx="12" fill="#141720" fill-opacity="0.78" stroke="#262B38" stroke-width="1" />
       <text x="4" y="10" class="mono" font-size="9.5" fill="#64748B" letter-spacing="1.4">SYSTEM TOPOLOGY // PROD</text>
       <circle cx="316" cy="6" r="3" fill="#10B981">
         <animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" repeatCount="indefinite" />
       </circle>
 
-      <!-- Signal routes -->
       <path d="M 122 58 H 164 V 104 H 198" fill="none" stroke="#C5132D" stroke-width="1.5" stroke-opacity="0.55" class="dash-a" />
       <path d="M 122 148 H 164 V 104 H 198" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-opacity="0.45" class="dash-b" />
 
-      <!-- Glowing data packets (halo + core, zero heavy filters) -->
+      <!-- Moving crimson packet (active immediately) -->
       <g>
         <circle r="6" fill="#C5132D" fill-opacity="0.32">
           <animateMotion dur="3.2s" repeatCount="indefinite" path="M 122 58 H 164 V 104 H 198" />
@@ -143,28 +134,26 @@
           <animateMotion dur="3.2s" repeatCount="indefinite" path="M 122 58 H 164 V 104 H 198" />
         </circle>
       </g>
+      <!-- Moving silver packet (active immediately, no delayed parking at 0,0) -->
       <g>
         <circle r="5.5" fill="#E2E8F0" fill-opacity="0.22">
-          <animateMotion dur="3.8s" begin="1.3s" repeatCount="indefinite" path="M 122 148 H 164 V 104 H 198" />
+          <animateMotion dur="3.8s" repeatCount="indefinite" path="M 122 148 H 164 V 104 H 198" />
         </circle>
         <circle r="2.6" fill="#F8FAFC">
-          <animateMotion dur="3.8s" begin="1.3s" repeatCount="indefinite" path="M 122 148 H 164 V 104 H 198" />
+          <animateMotion dur="3.8s" repeatCount="indefinite" path="M 122 148 H 164 V 104 H 198" />
         </circle>
       </g>
 
-      <!-- Node A: Python Backend -->
       <rect x="4" y="34" width="118" height="48" rx="8" fill="#191D28" stroke="#303646" stroke-width="1.1" />
       <rect x="4" y="34" width="118" height="2" rx="1" fill="#C5132D" fill-opacity="0.85" />
       <text x="16" y="54" class="mono" font-size="9.5" font-weight="600" fill="#FDA4AF" letter-spacing="0.5">API CORE</text>
       <text x="16" y="71" class="sans" font-size="10.5" fill="#CBD5E1">FastAPI · Django</text>
 
-      <!-- Node B: AI & Agents -->
       <rect x="4" y="124" width="118" height="48" rx="8" fill="#191D28" stroke="#303646" stroke-width="1.1" />
       <rect x="4" y="124" width="118" height="2" rx="1" fill="#94A3B8" fill-opacity="0.7" />
       <text x="16" y="144" class="mono" font-size="9.5" font-weight="600" fill="#E2E8F0" letter-spacing="0.5">AI AGENTS</text>
       <text x="16" y="161" class="sans" font-size="10.5" fill="#94A3B8">LangGraph · RAG</text>
 
-      <!-- Node C: Transactional & Multi-LLM -->
       <rect x="198" y="74" width="122" height="60" rx="8" fill="#1B1922" stroke="#C5132D" stroke-opacity="0.55" stroke-width="1.2">
         <animate attributeName="stroke-opacity" values="0.35;0.85;0.35" dur="4.2s" repeatCount="indefinite" />
       </rect>
@@ -173,8 +162,8 @@
       <text x="210" y="126" class="sans" font-size="10" fill="#94A3B8">Multi-LLM · Celery</text>
     </g>
 
-    <!-- Left-side Editorial Identity -->
-    <g class="r1">
+    <!-- Left-side Editorial Identity (100% legible from frame 0) -->
+    <g>
       <rect x="44" y="38" width="298" height="26" rx="13" fill="#181A22" stroke="#2B2F3D" stroke-width="1" />
       <circle cx="58" cy="51" r="6" fill="#C5132D" fill-opacity="0.25">
         <animate attributeName="r" values="4;8;4" dur="2.6s" repeatCount="indefinite" />
@@ -184,36 +173,24 @@
       <text x="72" y="55" class="mono" font-size="10.5" fill="#D1D5DB" letter-spacing="0.8">BACKEND &amp; AI ENGINEER · 3+ YRS</text>
     </g>
 
-    <!-- Name + subtle metallic shimmer -->
-    <g class="r2">
+    <g>
       <text x="44" y="124" class="sans" font-size="46" font-weight="800" fill="url(#name-grad-d)" letter-spacing="-1.2">Ahmed Shawky</text>
       <text x="44" y="124" class="sans" font-size="46" font-weight="800" fill="url(#name-shimmer-d)" letter-spacing="-1.2">Ahmed Shawky</text>
     </g>
 
-    <!-- Positioning line -->
-    <text x="44" y="156" class="sans r3" font-size="15.5" font-weight="500" fill="#9CA3AF">
+    <text x="44" y="156" class="sans" font-size="15.5" font-weight="500" fill="#9CA3AF">
       Distributed Backend Architecture  ·  Production AI Systems
     </text>
 
-    <!-- Rotating engineering capability ticker -->
-    <g class="r4">
+    <g>
       <rect x="44" y="182" width="514" height="40" rx="8" fill="#141720" stroke="#252936" stroke-width="1" />
       <rect x="44" y="182" width="3.5" height="40" rx="1.75" fill="#C5132D" />
-      <text x="60" y="206" class="sans" font-size="12.5" font-weight="500" fill="#F3F4F6">
-        <tspan class="t1">Transactional Python APIs · FastAPI · Django · PostgreSQL · Redis · Celery</tspan>
-      </text>
-      <text x="60" y="206" class="sans" font-size="12.5" font-weight="500" fill="#F3F4F6">
-        <tspan class="t2">Founder of Careeroo · 5,000+ Users · 15K+ Daily Tasks · 8,300+ Tests</tspan>
-      </text>
-      <text x="60" y="206" class="sans" font-size="12.5" font-weight="500" fill="#F3F4F6">
-        <tspan class="t3">Saudi ERP/CRM · 4 Ledgers · ZATCA Phase 2 · WhatsApp AI · 4,000+ Tests</tspan>
-      </text>
-      <text x="60" y="206" class="sans" font-size="12.5" font-weight="500" fill="#F3F4F6">
-        <tspan class="t4">LangGraph Multi-Agent Orchestration · Grounded RAG · Multi-LLM Failover</tspan>
-      </text>
+      <text x="60" y="206" class="sans t1" font-size="12.5" font-weight="500" fill="#F3F4F6">Transactional Python APIs · FastAPI · Django · PostgreSQL · Redis · Celery</text>
+      <text x="60" y="206" class="sans t2" font-size="12.5" font-weight="500" fill="#F3F4F6">Founder of Careeroo · 5,000+ Users · 15K+ Daily Tasks · 8,300+ Tests</text>
+      <text x="60" y="206" class="sans t3" font-size="12.5" font-weight="500" fill="#F3F4F6">Saudi ERP/CRM · 4 Ledgers · ZATCA Phase 2 · WhatsApp AI · 4,000+ Tests</text>
+      <text x="60" y="206" class="sans t4" font-size="12.5" font-weight="500" fill="#F3F4F6">LangGraph Multi-Agent Orchestration · Grounded RAG · Multi-LLM Failover</text>
     </g>
 
-    <!-- Bottom ambient crimson sweep -->
     <rect x="0" y="277" width="340" height="3" fill="url(#beam-d)" class="sweep" />
   </g>
 

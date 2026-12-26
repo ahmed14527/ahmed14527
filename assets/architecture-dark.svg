@@ -37,18 +37,18 @@
     <path d="M 518 108 H 554 V 66 H 590" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-opacity="0.55" class="flow-s" />
     <path d="M 518 108 H 554 V 148 H 590" fill="none" stroke="#C5132D" stroke-width="1.6" stroke-opacity="0.65" class="flow-c" />
 
-    <!-- Moving telemetry packets -->
+    <!-- Moving telemetry packets (all active from frame 0, no parked dots at 0,0) -->
     <g>
       <circle r="5.5" fill="#E2E8F0" fill-opacity="0.22"><animateMotion dur="2s" repeatCount="indefinite" path="M 216 108 H 274" /></circle>
       <circle r="2.6" fill="#F8FAFC"><animateMotion dur="2s" repeatCount="indefinite" path="M 216 108 H 274" /></circle>
     </g>
     <g>
-      <circle r="5.5" fill="#E2E8F0" fill-opacity="0.22"><animateMotion dur="2.7s" begin="0.4s" repeatCount="indefinite" path="M 518 108 H 554 V 66 H 590" /></circle>
-      <circle r="2.6" fill="#F8FAFC"><animateMotion dur="2.7s" begin="0.4s" repeatCount="indefinite" path="M 518 108 H 554 V 66 H 590" /></circle>
+      <circle r="5.5" fill="#E2E8F0" fill-opacity="0.22"><animateMotion dur="2.7s" repeatCount="indefinite" path="M 518 108 H 554 V 66 H 590" /></circle>
+      <circle r="2.6" fill="#F8FAFC"><animateMotion dur="2.7s" repeatCount="indefinite" path="M 518 108 H 554 V 66 H 590" /></circle>
     </g>
     <g>
-      <circle r="6" fill="#C5132D" fill-opacity="0.35"><animateMotion dur="2.9s" begin="0.8s" repeatCount="indefinite" path="M 518 108 H 554 V 148 H 590" /></circle>
-      <circle r="2.8" fill="#FB7185"><animateMotion dur="2.9s" begin="0.8s" repeatCount="indefinite" path="M 518 108 H 554 V 148 H 590" /></circle>
+      <circle r="6" fill="#C5132D" fill-opacity="0.35"><animateMotion dur="3.1s" repeatCount="indefinite" path="M 518 108 H 554 V 148 H 590" /></circle>
+      <circle r="2.8" fill="#FB7185"><animateMotion dur="3.1s" repeatCount="indefinite" path="M 518 108 H 554 V 148 H 590" /></circle>
     </g>
 
     <!-- Node 1: Edge & Enterprise -->
